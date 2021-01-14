@@ -1,5 +1,3 @@
-## Setup
-
 1. [Invite the bot](https://discord.com/oauth2/authorize?client_id=743439007777685537&scope=bot&permissions=0)
 
 2. Ensure the bot has relevant permissions. These can be set on the bot specific role or a generic one.
