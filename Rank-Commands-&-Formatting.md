@@ -10,7 +10,7 @@
 |``>rank_format (Rank ID)`` | Sets the formatting of the specified Rank. (See Rank Formatting)
 |``>rank_set (@User)`` | Sets the mentioned User to the rank number specified.
 |``>rank_remove (Rank ID)`` | Removes the specified Rank. *NOTE: Rank 0 cannot be removed as it is the default*
-|``>sername (@User)`` | Re-Sets the formatted name for the user. 
+|``>setname (@User)`` | Re-Sets the formatted name for the user. 
 
 
 ## Formatting
