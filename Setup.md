@@ -6,7 +6,7 @@
 
 3. Setup a default landing channel. This channel is one that any new user can see into when they join. Its recommended they can **only** see this channel and relevant one such as rules. Then set a new Role to be your member role. This role allows access into the main majority of your channels and categories.
 
-4. Now use the ``INSERT COMMAND FOR SETTING REGISTER ROLE`` command to set the member role on the bot. This will mean that the bot will give new users this role once they have registered with the bot in **your** server. *Note: Your user data (meaning registration) is PER server. and will not carry over between them.*
+4. Now use the ``>register_role (@Role)`` command to set the member role on the bot. This will mean that the bot will give new users this role once they have registered with the bot in **your** server. *Note: Your user data (meaning registration) is PER server. and will not carry over between them.*
 
 5. Next you will want to modify the Ranks available to you in your server. You can do this via the following commands. Ranks are simply a form of title and visual state for the user, they do NOT affect what powers people have. *Ref: Rank Commands and Rank Formatting*
 
