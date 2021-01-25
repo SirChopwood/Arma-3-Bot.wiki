@@ -8,6 +8,7 @@
 |``>section_slot_add (Section Name)`` | Adds a new Slot to the Section. |
 |``>section_slot_assign (Section Name)`` | Assigns a unit to a Slot. |
 |``>section_remove (Section Name)`` | Removes a Section |
+
 ![Section Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/SectionBreakdown1.png)
 ![Section Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/SectionBreakdown2.png)
 1. Section Name
