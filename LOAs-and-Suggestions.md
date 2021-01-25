@@ -1,5 +1,7 @@
 # Suggestions
+
 ![Suggestion Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/SuggestionExample.png)
+
 | Command | Description |
 |:---:|:---:|
 |``>suggestion_set`` | Assigns the channel to be a suggestion channel. The bot will take control of this channel and post a header to be used. |
@@ -17,7 +19,9 @@
 
 
 # Leave of Absense
-![LOA Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/LOAExample.png)
+
+![Active LOA Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/LOAActiveExample.png)
+
 | Command | Description |
 |:---:|:---:|
 |``>loa_set`` | Assigns the channel to be a suggestion channel. The bot will take control of this channel and post a header to be used. |
@@ -26,9 +30,9 @@
 
 **LOA Header:**
 
-![Suggestion Header Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/LOAHeaderExample.png)
+![LOA Header Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/LOAHeaderExample.png)
 
 **LOA Posts (Active/Inactive):**
 
-![Suggestion Results Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/LOAActiveExample.png)
-![Suggestion Results Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/LOAInactiveExample.png)
+![Active LOA Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/LOAActiveExample.png)
+![Inactive LOA Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/LOAInactiveExample.png)
