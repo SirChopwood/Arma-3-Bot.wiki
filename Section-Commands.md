@@ -7,6 +7,7 @@
 |``>section_name (Old Name)\|(New Name)`` | Renames a Section. |
 |``>section_slot_add (Section Name)`` | Adds a new Slot to the Section. |
 |``>section_slot_assign (Section Name)`` | Assigns a unit to a Slot. |
+|``>enlist (Section Name)`` | Alias of ^ |
 |``>section_remove (Section Name)`` | Removes a Section |
 
 ![Section Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/SectionBreakdown1.png)
