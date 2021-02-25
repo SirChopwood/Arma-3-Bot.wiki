@@ -15,4 +15,4 @@ _Any red/green reactions to applications are purely for polling, and do not affe
 
 **Response:**
 
-![Suggestion Results Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/ApplicationResultsExample.png)
+![Application Results Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/ApplicationResultsExample.png)
