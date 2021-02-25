@@ -1,5 +1,3 @@
-# Suggestions
-
 ![Suggestion Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/SuggestionExample.png)
 
 | Command | Description |
