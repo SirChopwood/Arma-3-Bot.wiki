@@ -44,4 +44,4 @@ To set the format of a rank, use ``>rank_format (ID)``
 * Result: *Enginseer Aether-425*
 
 * Format:``$RS. $FI. $LN``
-* Result: *Enginseer. A.Ramiris*
+* Result: *Enginseer. A. Ramiris*
