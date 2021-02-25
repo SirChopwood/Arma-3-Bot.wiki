@@ -1,4 +1,4 @@
-![Application Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/SuggestionExample.png)
+![Application Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/ApplicationExample.png)
 
 | Command | Description |
 |:---:|:---:|
@@ -11,8 +11,8 @@ _Any red/green reactions to applications are purely for polling, and do not affe
 
 **Application:**
 
-![Suggestion Header Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/SuggestionHeaderExample.png)
+![Application Response Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/ApplicationResponseExample.png)
 
 **Response:**
 
-![Suggestion Results Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/SuggestionResultsExample.png)
+![Suggestion Results Example](https://github.com/SirChopwood/Arma-3-Bot/blob/master/wiki/ApplicationResultsExample.png)
